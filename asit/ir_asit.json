@@ -1,0 +1,16 @@
+{
+  "asitVersion": "0.8",
+  "permanentId": "002-chronotopology-causal-betti-and-persistence",
+  "repoNumber": 2,
+  "stack": "rust",
+  "edition": "lite",
+  "pipelineStages": [
+    "Temporal events",
+    "filtration builder",
+    "persistence core",
+    "Betti/causal reports"
+  ],
+  "verificationStrategy": "Known-complex Betti fixtures; temporal boundary tests; scale benchmarks",
+  "dagAcyclic": true,
+  "invariant": "IncorrectReuse == 0"
+}
